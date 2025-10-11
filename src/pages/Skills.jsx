@@ -34,6 +34,8 @@ const skills = [
   { name: "Linux", category: "DevOps", icon: <FaLinux className="text-gray-300" /> },
   { name: "Git", category: "DevOps", icon: <FaGitAlt className="text-red-500" /> },
   { name: "GitHub", category: "DevOps", icon: <FaGithub className="text-gray-200" /> },
+  { name: "Jira", category: "DevOps", icon: <SiJira  className="text-gray-200" /> },
+  { name: "Slack", category: "DevOps", icon: <SiSlack className="text-gray-200" /> },
 ];
 
 const Skills = () => {

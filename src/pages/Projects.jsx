@@ -5,6 +5,17 @@ import { FiExternalLink } from "react-icons/fi";
 
 const projects = [
   {
+  title: "BookMart",
+  description:
+    "An online platform for buying and selling books with separate panels for users and admins. Users can browse, search, and purchase books, while admins can manage inventory, orders, and user activity — all within a clean, responsive interface.",
+  tech: ["React", "Node.js", "Express", "MongoDB","JWT","Tailwind CSS"],
+  codeUrl: "https://github.com/12ManojKumar/bookmart",
+  liveUrl: "https://book-store-two-sage.vercel.app/",
+  icon: FaBookOpen,
+  accent: "text-blue-500",
+},
+
+  {
     title: "CineStream",
     description:
       "A full-stack movie streaming application with secure login/signup using Firebase, real-time content from TMDb API, and categorized movie sections like Trending, Top Rated, and Action.",
@@ -30,7 +41,7 @@ const projects = [
       "A modern, responsive portfolio website showcasing projects, skills, and experience with smooth animations.",
     tech: ["React", "Framer Motion", "Tailwind CSS", "Vite"],
     codeUrl: "https://github.com/12ManojKumar/portfolio",
-    liveUrl: "https://portfolio.example.com",
+    liveUrl: "https://portfolio-livid-beta-68.vercel.app/",
     icon: FaLaptop,
     accent: "text-green-500",
   },
