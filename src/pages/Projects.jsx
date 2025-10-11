@@ -1,6 +1,6 @@
 // src/pages/Projects.jsx
 import React from "react";
-import { FaGithub, FaCode, FaRocket, FaLaptop } from "react-icons/fa";
+import { FaGithub, FaCode, FaRocket, FaLaptop,FaBookOpen } from "react-icons/fa";
 import { FiExternalLink } from "react-icons/fi";
 
 const projects = [

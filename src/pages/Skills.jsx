@@ -15,7 +15,9 @@ import {
 import {  SiTailwindcss,
   SiBootstrap,
   SiExpress,
-  SiMongodb, } from "react-icons/si";
+  SiMongodb,
+  SiJira,
+  SiSlack } from "react-icons/si";
 
 const skills = [
   { name: "HTML", category: "Frontend", icon: <FaHtml5 className="text-orange-500" /> },
